@@ -1,25 +1,25 @@
 class AndthenStudio < Formula
   desc "Local companion app for the AndThen spec-driven-development plugin"
   homepage "https://github.com/IT-HUSET/homebrew-andthen-studio"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   on_macos do
     depends_on arch: :arm64
     on_arm do
-      url "https://github.com/IT-HUSET/homebrew-andthen-studio/releases/download/v0.3.0/andthen_studio-v0.3.0-macos-arm64.tar.gz"
-      sha256 "081e5820f5342ccbeb1229988ab4f4546a5e15662ecc8fc9821621da43cc45d6"
+      url "https://github.com/IT-HUSET/homebrew-andthen-studio/releases/download/v0.3.1/andthen_studio-v0.3.1-macos-arm64.tar.gz"
+      sha256 "62821b47794cb8426b8d8549c09983505ae40d82c2f4879ef1f2f9103a245996"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/IT-HUSET/homebrew-andthen-studio/releases/download/v0.3.0/andthen_studio-v0.3.0-linux-arm64.tar.gz"
-      sha256 "379e71c6057d9895598ad6bab4e907621b886a59f7e96c618ba96f98b57e1896"
+      url "https://github.com/IT-HUSET/homebrew-andthen-studio/releases/download/v0.3.1/andthen_studio-v0.3.1-linux-arm64.tar.gz"
+      sha256 "1f4a492858459aeecbd8e4fe1ff0676367b3bcf70aaa9ba7de3cd7c12a11f868"
     end
     on_intel do
-      url "https://github.com/IT-HUSET/homebrew-andthen-studio/releases/download/v0.3.0/andthen_studio-v0.3.0-linux-x64.tar.gz"
-      sha256 "3894c4ca11fcb751f65bb4bafdd8801f53150ba5eec0c277ef6cbe4bbb4f9b9c"
+      url "https://github.com/IT-HUSET/homebrew-andthen-studio/releases/download/v0.3.1/andthen_studio-v0.3.1-linux-x64.tar.gz"
+      sha256 "3f9ec2f504efb907b5008564ee06d04730064442c511a327c3dca31a64bdabaa"
     end
   end
 
