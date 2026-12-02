@@ -4,26 +4,47 @@ Binaries of AndThen Studio, a local companion app for the [AndThen](https://gith
 
 ## Install
 
+Pick one way per machine: each installs its own copy, and the one first on your `PATH` wins.
+
 ```bash
-# macOS / Linux
-curl -fsSL https://github.com/IT-HUSET/andthen-studio-releases/releases/latest/download/install.sh | sh
+# macOS (Apple silicon) / Linux – Homebrew
+brew install it-huset/andthen-studio/andthen-studio
 ```
 
 ```powershell
-# Windows (PowerShell)
-irm https://github.com/IT-HUSET/andthen-studio-releases/releases/latest/download/install.ps1 | iex
+# Windows – Scoop
+scoop bucket add andthen-studio https://github.com/IT-HUSET/homebrew-andthen-studio
+scoop install andthen-studio
 ```
 
-Re-run the same command to update.
+```bash
+# macOS / Linux – install script
+curl -fsSL https://github.com/IT-HUSET/homebrew-andthen-studio/releases/latest/download/install.sh | sh
+```
+
+```powershell
+# Windows (PowerShell) – install script
+irm https://github.com/IT-HUSET/homebrew-andthen-studio/releases/latest/download/install.ps1 | iex
+```
+
+To update, run `brew upgrade andthen-studio` or `scoop update andthen-studio`, or re-run the install script.
 
 ## Uninstall
 
 ```bash
-curl -fsSL https://github.com/IT-HUSET/andthen-studio-releases/releases/latest/download/uninstall.sh | sh
+brew uninstall andthen-studio
 ```
 
 ```powershell
-irm https://github.com/IT-HUSET/andthen-studio-releases/releases/latest/download/uninstall.ps1 | iex
+scoop uninstall andthen-studio
+```
+
+```bash
+curl -fsSL https://github.com/IT-HUSET/homebrew-andthen-studio/releases/latest/download/uninstall.sh | sh
+```
+
+```powershell
+irm https://github.com/IT-HUSET/homebrew-andthen-studio/releases/latest/download/uninstall.ps1 | iex
 ```
 
 ## License
