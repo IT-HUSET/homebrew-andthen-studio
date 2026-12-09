@@ -27,7 +27,11 @@ curl -fsSL https://github.com/IT-HUSET/homebrew-andthen-studio/releases/latest/d
 irm https://github.com/IT-HUSET/homebrew-andthen-studio/releases/latest/download/install.ps1 | iex
 ```
 
-To update, run `brew upgrade andthen-studio` or `scoop update andthen-studio`, or re-run the install script.
+Run `andthen-studio` from your project directory, or `andthen-studio --version` to check the installed version.
+The installers also provide `andthen_studio` for existing scripts.
+
+To update a Homebrew installation, run `brew update` and `brew upgrade andthen-studio`. For Scoop, run
+`scoop update andthen-studio`. If you used an install script, rerun it.
 
 ## Uninstall
 
@@ -49,4 +53,4 @@ irm https://github.com/IT-HUSET/homebrew-andthen-studio/releases/latest/download
 
 ## License
 
-[MIT](LICENSE). `andthen_studio --licenses` prints the notices of the third-party code the binaries embed.
+[MIT](LICENSE). `andthen-studio --licenses` prints the notices of the third-party code the binaries embed.

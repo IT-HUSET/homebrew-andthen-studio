@@ -1,13 +1,16 @@
 {
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "Local companion app for the AndThen spec-driven-development plugin",
   "homepage": "https://github.com/IT-HUSET/homebrew-andthen-studio",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/IT-HUSET/homebrew-andthen-studio/releases/download/v0.4.2/andthen_studio-v0.4.2-windows-x64.zip",
-      "hash": "751a687a976a071a1d80b0ffc504eb70c98093ae8fb50b39308d506978cdca4f"
+      "url": "https://github.com/IT-HUSET/homebrew-andthen-studio/releases/download/v0.4.3/andthen_studio-v0.4.3-windows-x64.zip",
+      "hash": "e5d0c7ade51557046abf09f83faccb4f70973e60a9b357829508514fe103b3f9"
     }
   },
-  "bin": "andthen_studio.exe"
+  "bin": [
+    ["andthen_studio.exe", "andthen-studio"],
+    "andthen_studio.exe"
+  ]
 }
